@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {
+      "name": "Sales Pitch Generator Agent",
+      "agent_id": "698ba36482f6dcfe57c94262",
+      "type": "single",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    }
+  ],
+  "workflow_created": true
+}

@@ -1,0 +1,72 @@
+{
+  "agent_name": "Sales Pitch Generator Agent",
+  "agent_id": "698ba36482f6dcfe57c94262",
+  "agent_purpose": "Analyzes product documents and generates B2B sales pitches",
+  "description": "Generates structured B2B sales pitches with executive summary, features/benefits, technical specs, ROI analysis, and call to action. Returns both individual sections and a combined full_pitch field with markdown formatting.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "executive_summary": "string",
+        "key_features_and_benefits": "string",
+        "technical_specifications": "string",
+        "roi_and_value_proposition": "string",
+        "call_to_action": "string",
+        "full_pitch": "string",
+        "tone_used": "string",
+        "word_count": "number",
+        "product_name": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "This is a sample B2B sales pitch for a hypothetical cloud-based workflow automation platform.",
+      "data": {
+        "executive_summary": "Unlock the full potential of your enterprise operations with WorkflowX, the next-generation cloud-based workflow automation platform designed for forward-thinking businesses. Streamline complex processes, reduce manual errors, and accelerate productivity with a solution trusted by industry leaders.",
+        "key_features_and_benefits": "## Key Features & Benefits\n\n- **Intuitive Drag-and-Drop Builder:** Enable your teams to create and modify workflows effortlessly without technical expertise.\n- **Real-Time Analytics Dashboard:** Monitor progress and bottlenecks live and make data-driven decisions instantly.\n- **Seamless Third-Party Integrations:** Connect with major ERP, CRM, and collaboration tools out-of-the-box for end-to-end automation.\n- **Robust Security & Compliance:** Enterprise-grade encryption and compliance with GDPR, HIPAA, and SOC 2 ensures data protection and regulatory peace of mind.",
+        "technical_specifications": "## Technical Specifications\n\n- 99.99% Uptime SLA\n- RESTful API access\n- Supports OAuth 2.0 authentication\n- Multi-tenant cloud architecture\n- Compatible with major browsers and devices\n- Role-based access controls and granular permissions",
+        "roi_and_value_proposition": "## ROI & Value Proposition\n\nOrganizations leveraging WorkflowX have reduced process cycle times by up to 40%, cut operational costs by 30%, and increased employee productivity by an average of 25%. With pay-as-you-go pricing, maximum value is delivered regardless of company size, ensuring rapid ROI realization typically within the first 6 months.",
+        "call_to_action": "## Call to Action\n\nEmpower your team to work smarter, faster, and more securely. Schedule a personalized demo of WorkflowX today and see how we can transform your business operations.",
+        "full_pitch": "## Executive Summary\nUnlock the full potential of your enterprise operations with WorkflowX, the next-generation cloud-based workflow automation platform designed for forward-thinking businesses. Streamline complex processes, reduce manual errors, and accelerate productivity with a solution trusted by industry leaders.\n\n## Key Features & Benefits\n- **Intuitive Drag-and-Drop Builder:** Enable your teams to create and modify workflows effortlessly without technical expertise.\n- **Real-Time Analytics Dashboard:** Monitor progress and bottlenecks live and make data-driven decisions instantly.\n- **Seamless Third-Party Integrations:** Connect with major ERP, CRM, and collaboration tools out-of-the-box for end-to-end automation.\n- **Robust Security & Compliance:** Enterprise-grade encryption and compliance with GDPR, HIPAA, and SOC 2 ensures data protection and regulatory peace of mind.\n\n## Technical Specifications\n- 99.99% Uptime SLA\n- RESTful API access\n- Supports OAuth 2.0 authentication\n- Multi-tenant cloud architecture\n- Compatible with major browsers and devices\n- Role-based access controls and granular permissions\n\n## ROI & Value Proposition\nOrganizations leveraging WorkflowX have reduced process cycle times by up to 40%, cut operational costs by 30%, and increased employee productivity by an average of 25%. With pay-as-you-go pricing, maximum value is delivered regardless of company size, ensuring rapid ROI realization typically within the first 6 months.\n\n## Call to Action\nEmpower your team to work smarter, faster, and more securely. Schedule a personalized demo of WorkflowX today and see how we can transform your business operations.",
+        "tone_used": "Professional",
+        "word_count": 382,
+        "product_name": "WorkflowX"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Pitch Generator Agent",
+      "timestamp": "2024-06-05T15:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T21:32:06.666725",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "This is a sample B2B sales pitch for a hypothetical cloud-based workflow automation platform.",
+      "data": {
+        "executive_summary": "Unlock the full potential of your enterprise operations with WorkflowX, the next-generation cloud-based workflow automation platform designed for forward-thinking businesses. Streamline complex processes, reduce manual errors, and accelerate productivity with a solution trusted by industry leaders.",
+        "key_features_and_benefits": "## Key Features & Benefits\n\n- **Intuitive Drag-and-Drop Builder:** Enable your teams to create and modify workflows effortlessly without technical expertise.\n- **Real-Time Analytics Dashboard:** Monitor progress and bottlenecks live and make data-driven decisions instantly.\n- **Seamless Third-Party Integrations:** Connect with major ERP, CRM, and collaboration tools out-of-the-box for end-to-end automation.\n- **Robust Security & Compliance:** Enterprise-grade encryption and compliance with GDPR, HIPAA, and SOC 2 ensures data protection and regulatory peace of mind.",
+        "technical_specifications": "## Technical Specifications\n\n- 99.99% Uptime SLA\n- RESTful API access\n- Supports OAuth 2.0 authentication\n- Multi-tenant cloud architecture\n- Compatible with major browsers and devices\n- Role-based access controls and granular permissions",
+        "roi_and_value_proposition": "## ROI & Value Proposition\n\nOrganizations leveraging WorkflowX have reduced process cycle times by up to 40%, cut operational costs by 30%, and increased employee productivity by an average of 25%. With pay-as-you-go pricing, maximum value is delivered regardless of company size, ensuring rapid ROI realization typically within the first 6 months.",
+        "call_to_action": "## Call to Action\n\nEmpower your team to work smarter, faster, and more securely. Schedule a personalized demo of WorkflowX today and see how we can transform your business operations.",
+        "full_pitch": "## Executive Summary\nUnlock the full potential of your enterprise operations with WorkflowX, the next-generation cloud-based workflow automation platform designed for forward-thinking businesses. Streamline complex processes, reduce manual errors, and accelerate productivity with a solution trusted by industry leaders.\n\n## Key Features & Benefits\n- **Intuitive Drag-and-Drop Builder:** Enable your teams to create and modify workflows effortlessly without technical expertise.\n- **Real-Time Analytics Dashboard:** Monitor progress and bottlenecks live and make data-driven decisions instantly.\n- **Seamless Third-Party Integrations:** Connect with major ERP, CRM, and collaboration tools out-of-the-box for end-to-end automation.\n- **Robust Security & Compliance:** Enterprise-grade encryption and compliance with GDPR, HIPAA, and SOC 2 ensures data protection and regulatory peace of mind.\n\n## Technical Specifications\n- 99.99% Uptime SLA\n- RESTful API access\n- Supports OAuth 2.0 authentication\n- Multi-tenant cloud architecture\n- Compatible with major browsers and devices\n- Role-based access controls and granular permissions\n\n## ROI & Value Proposition\nOrganizations leveraging WorkflowX have reduced process cycle times by up to 40%, cut operational costs by 30%, and increased employee productivity by an average of 25%. With pay-as-you-go pricing, maximum value is delivered regardless of company size, ensuring rapid ROI realization typically within the first 6 months.\n\n## Call to Action\nEmpower your team to work smarter, faster, and more securely. Schedule a personalized demo of WorkflowX today and see how we can transform your business operations.",
+        "tone_used": "Professional",
+        "word_count": 382,
+        "product_name": "WorkflowX"
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Pitch Generator Agent",
+      "timestamp": "2024-06-05T15:00:00Z"
+    }
+  }
+}
